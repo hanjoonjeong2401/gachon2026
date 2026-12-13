@@ -1,23 +1,19 @@
-#❤️Semiconductor Design Environment 
-* 반도체 개발에 필요한 환경과 자동화 
-프로젝트
-
-### Hi there, I'm Hanjoon Jeong 👋
+# Hi there, I'm Hanjoon Jeong 👋
 
 Freshman in **Semiconductor Design** at Gachon University.  
 Aiming to bridge hardware design and software engineering.
 
 ---
 
-### 💡 Interests
+# 💡 Interests
 * **Semiconductor & Circuit Design:** Device physics, digital/analog circuits
 * **AI Hardware:** Deep learning models and hardware accelerators (NPU/ASIC)
 
-### 🌱 Currently Learning
+# 🌱 Currently Learning
 * Fundamentals of semiconductor engineering & circuit theory
 * Linux environments & version control with Git/GitHub
 
-### 🛠 Tech Stack & Tools
+# 🛠 Tech Stack & Tools
 <p>
   <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black"/>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
