@@ -5,6 +5,9 @@ Aiming to bridge hardware design and software engineering.
 
 ---
 
+# 💼 Affiliation
+* **[Mobilint](https://www.mobilint.com/)** — Contracted Track (AI Semiconductor Fabless)
+
 # 💡 Interests
 * **Semiconductor & Circuit Design:** Device physics, digital/analog circuits
 * **AI Hardware:** Deep learning models and hardware accelerators (NPU/ASIC)
