@@ -2,8 +2,7 @@
 * 반도체 개발에 필요한 환경과 자동화 
 프로젝트
 
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
-### Hi there, I'm Hanjun Jung 👋
+### Hi there, I'm Hanjoon Jeong 👋
 
 Freshman in **Semiconductor Design** at Gachon University.  
 Aiming to bridge hardware design and software engineering.
