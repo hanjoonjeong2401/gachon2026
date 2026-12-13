@@ -1,4 +1,4 @@
-# Hi there, I'm Hanjoon Jeong 👋
+# Hi, I'm Hanjoon Jeong 👋
 
 Freshman in **Semiconductor Design** at Gachon University.  
 Aiming to bridge hardware design and software engineering.
