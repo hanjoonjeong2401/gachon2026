@@ -1,0 +1,11 @@
+" ============================================================================
+" Netrw Directory Listing                                        (netrw v149)
+"   /home/gacheon35/gachon2026/2_TCL
+"   Sorted by time
+"   Quick Help: <F1>:help  -:go up dir  D:delete  R:rename  s:sort-by  x:exec
+" ============================================================================
+TOC
+.TOC.swp
+01_hello.tcl*
+./
+../
